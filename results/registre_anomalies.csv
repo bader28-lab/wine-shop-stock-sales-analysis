@@ -1,0 +1,9 @@
+fichier,colonne,probleme,nb_lignes,decision
+erp,price,prix de vente négatif,3,"exclu des analyses de prix, à corriger dans l'ERP"
+erp,stock_quantity,stock négatif,2,"compté à 0 dans la valorisation, à vérifier (commande en attente ?)"
+erp,stock_status,statut incohérent avec la quantité,2,statut recalculé depuis la quantité
+web,sku,"fiche produit sans SKU, ventes négatives",2,"exclue : aucune jointure possible, à recréer dans WordPress"
+liaison,id_web,produit ERP sans correspondance web,91,conservé : produit hors ligne ou liaison à compléter
+erp,onsale_web,marqué en vente sans fiche web,3,à vérifier : fiche manquante ou liaison incomplète
+erp,stock_quantity,en vente sur le site sans stock,48,"risque de commande impossible à servir, synchroniser le stock"
+erp,price,prix de vente inférieur au prix d'achat,1,à vérifier : erreur probable de saisie
