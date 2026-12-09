@@ -1,4 +1,4 @@
-# 🍷 Wine Shop Stock and Sales Analysis in Python
+# Wine Shop Stock and Sales Analysis in Python
 
 **Can an online wine shop trust its data, and where does its money sit?** Three exports that do not talk to each other (ERP, WordPress shop, mapping table) audited, joined without losing or duplicating a product, then analysed: price outliers, revenue concentration, stock value, margins and correlations. Reviewed after delivery, with four conclusions corrected.
 
@@ -6,7 +6,7 @@
 
 Project 6 of the OpenClassrooms Data Analyst program · Deliverables are in French · [View the notebook on nbviewer](https://nbviewer.org/github/bader28-lab/wine-shop-stock-sales-analysis/blob/main/notebooks/bottleneck_stock_sales_analysis.ipynb)
 
-## 📋 Business context
+## Business context
 
 BottleNeck (case study) sells premium wines, champagnes and spirits online. Its product data lives in two tools: the ERP (prices, stock, purchase prices) and the WordPress shop (sales, product pages), linked by a mapping table maintained by hand. The sales manager asks to:
 
@@ -16,7 +16,7 @@ BottleNeck (case study) sells premium wines, champagnes and spirits online. Its 
 
 Sales cover one month (October).
 
-## 🎯 Key results
+## Key results
 
 Figures from the notebook, on 825 ERP products, 714 of them sold online.
 
@@ -26,17 +26,17 @@ Figures from the notebook, on 825 ERP products, 714 of them sold online.
 - **Stock is worth €298,628 at purchase price** (17,822 bottles), 7% of it on products that have no web page.
 - **Stock and sales move together** (Spearman 0.76), but the data cannot tell which drives which: stock most likely follows sales through replenishment, so it does not support "more stock, more sales".
 
-## 📁 Data
+## Data
 
 | File | Content | Grain | Rows | Published |
 |---|---|---|---|---|
-| `erp.xlsx` | Sale price, stock, stock status, purchase price, online flag | One row per product | 825 | ✅ |
-| `web.xlsx` | WordPress export: SKU, October sales, product name and type | Product pages, image attachments and empty rows | 1,513 (716 product pages) | ✅ |
-| `liaison.xlsx` | Mapping between ERP `product_id` and web SKU | One row per ERP product | 825 | ✅ |
+| `erp.xlsx` | Sale price, stock, stock status, purchase price, online flag | One row per product | 825 | Yes |
+| `web.xlsx` | WordPress export: SKU, October sales, product name and type | Product pages, image attachments and empty rows | 1,513 (716 product pages) | Yes |
+| `liaison.xlsx` | Mapping between ERP `product_id` and web SKU | One row per ERP product | 825 | Yes |
 
 Case study data provided by OpenClassrooms. The web export contains product descriptions only, no customer data.
 
-## 🔬 Approach
+## Approach
 
 | Decision | Why |
 |---|---|
@@ -61,7 +61,7 @@ I rewrote the notebook after the defense (the delivered one followed the course 
 - **Stock value**: negative stocks now count as zero instead of reducing the total (€298,628 instead of €298,556).
 - **Other fixes**: margin by category as a median instead of a mean of extreme values, SKU length no longer treated as an error, one product sold at a loss added to the register.
 
-## 🎓 Skills
+## Skills
 
 - Audit exports from several systems: keys, types, consistency rules, empty rows
 - Join tables safely: join type chosen from the business reference, key validation, trap of empty keys
@@ -70,7 +70,7 @@ I rewrote the notebook after the defense (the delivered one followed the course 
 - Read correlations carefully: Pearson against Spearman, correlation against causation
 - Present findings to a non-technical committee
 
-## 🛠️ Tech stack
+## Tech stack
 
 | Tool | Use |
 |---|---|
@@ -78,7 +78,7 @@ I rewrote the notebook after the defense (the delivered one followed the course 
 | Plotly, Kaleido | Interactive charts and their PNG exports |
 | Jupyter | Analysis notebook |
 
-## 🗂️ Repository structure
+## Repository structure
 
 ```
 ├── notebooks/
@@ -94,7 +94,7 @@ I rewrote the notebook after the defense (the delivered one followed the course 
 
 The deck is the one presented at the defense, so it still shows the delivered figures (52.6% Pareto, €298,556 stock value).
 
-## ▶️ How to reproduce
+## How to reproduce
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
@@ -104,17 +104,17 @@ jupyter lab notebooks/bottleneck_stock_sales_analysis.ipynb
 
 Then run all cells (Kernel, Restart Kernel and Run All Cells). The notebook reads `data/`, rewrites the charts in `images/` and the register in `results/`.
 
-## ⚠️ Limitations
+## Limitations
 
 - **One month of sales**: no seasonality or trend. October is a month of preparation for the holidays, so the months of stock are probably understated for slow sellers.
 - **Single VAT rate**: prices are converted to excluding VAT at 20%. Olive oil is at 5.5%, so its markup is underestimated, on less than 1% of revenue.
 - **Sale price only from the ERP**: discounts and promotions applied on the site are not in the data, so revenue is price times quantity, not cash received.
 - **Outliers judged from the product name**: high prices were accepted as premium wines from their names and categories, not checked against supplier invoices.
 
-## 🔒 Privacy
+## Privacy
 
 The web export has a `post_author` column, which holds only internal user IDs (1 and 2). It is not used. No customer data is involved.
 
-## 👤 Author
+## Author
 
 **Bader B.**, Data Analyst in training at OpenClassrooms
