@@ -2,9 +2,9 @@
 
 **Can an online wine shop trust its data, and where does its money sit?** Three exports that do not talk to each other (ERP, WordPress shop, mapping table) audited, joined without losing or duplicating a product, then analysed: price outliers, revenue concentration, stock value, margins and correlations. Reviewed after delivery, with four conclusions corrected.
 
-[![Revenue and stock share by category](images/05_stock_vs_ca.png)](notebooks/bottleneck_stock_sales_analysis.ipynb)
+[![Revenue and stock share by category](images/05_stock_vs_ca.png)](https://bader.page/wine-shop-stock-sales-analysis/)
 
-Project 6 of the OpenClassrooms Data Analyst program · Deliverables are in French · [View the notebook on nbviewer](https://nbviewer.org/github/bader28-lab/wine-shop-stock-sales-analysis/blob/main/notebooks/bottleneck_stock_sales_analysis.ipynb)
+Project 6 of the OpenClassrooms Data Analyst program · Deliverables are in French · **[Read the notebook online](https://bader.page/wine-shop-stock-sales-analysis/)**
 
 ## Business context
 
@@ -89,6 +89,9 @@ I rewrote the notebook after the defense (the delivered one followed the course 
 ├── images/                   Charts exported by the notebook
 ├── deliverables/
 │   └── bottleneck_presentation.pdf           Management committee deck, as delivered
+├── web/                      Web version of the notebook, served by GitHub Pages
+├── scripts/
+│   └── build_html.py                         Builds the web version
 └── requirements.txt
 ```
 
@@ -117,4 +120,4 @@ The web export has a `post_author` column, which holds only internal user IDs (1
 
 ## Author
 
-**Bader B.**, Data Analyst in training at OpenClassrooms
+**Bader B.**, Data Analyst in training at OpenClassrooms · [bader.page](https://bader.page) · [LinkedIn](https://www.linkedin.com/in/bader-b-2340a13b6/)
