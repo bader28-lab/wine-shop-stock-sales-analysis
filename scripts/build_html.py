@@ -60,7 +60,7 @@ addEventListener('scroll', suivre, {passive: true}); suivre();
 def menu(actif, bouton):
     """Navigation bar shared by every page of the project."""
     on = lambda page: ' class=on aria-current=page' if page == actif else ''
-    liens = ''.join(f'<a href="{f}"{on(f)}>{t}</a>' for _, f, t in PAGES)
+    liens = '<a href="../">Présentation</a>' + ''.join(f'<a href="{f}"{on(f)}>{t}</a>' for _, f, t in PAGES)
     return f'<nav class="nb-bar" aria-label="Navigation"><a class="nom" href="/">Bader B.</a>{liens}<a href="{REPO}">GitHub</a>{bouton}</nav>'
 
 

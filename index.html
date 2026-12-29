@@ -1,3 +1,15 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><title>Stock et ventes d’un caviste en ligne | Bader B.</title><meta http-equiv="refresh" content="0; url=web/notebook.html"><link rel="canonical" href="web/notebook.html"></head>
-<body><a href="web/notebook.html">Stock et ventes d’un caviste en ligne</a></body></html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Présentation | Stock et ventes d’un caviste</title><meta name="description" content="Présentation : stock et ventes d’un caviste en ligne."><link rel="canonical" href="https://bader.page/wine-shop-stock-sales-analysis/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>
+:root{--accent:#ff3300;--ink:#111;--line:#e4e4e4;--bar:52px;--side:300px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(var(--bar) + 16px)}
+body{margin:0;color:var(--ink);background:#fff;font:16px/1.6 -apple-system,"Segoe UI",Roboto,sans-serif}
+.nb-bar{position:fixed;inset:0 0 auto 0;height:var(--bar);z-index:50;display:flex;align-items:center;gap:22px;padding:0 24px;background:#fff;border-bottom:1px solid var(--line);font:500 14px/1 -apple-system,"Segoe UI",Roboto,sans-serif;white-space:nowrap;overflow-x:auto}
+.nb-bar a{color:var(--ink);text-decoration:none;padding:19px 0 16px;border-bottom:3px solid transparent}.nb-bar .nom{font-weight:800}.nb-bar a:hover,.nb-bar a.on{border-color:var(--accent)}
+.nb-bar .avis{color:#666;font-weight:400}.nb-bar button{margin-left:auto;font:inherit;padding:8px 14px;border:1px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}.nb-bar button:hover{background:var(--ink);color:#fff}
+
+body{overflow:hidden}.cadre{position:fixed;inset:var(--bar) 0 0 0;width:100%;height:calc(100% - var(--bar));border:0;background:#003d33}
+</style></head>
+<body><nav class="nb-bar" aria-label="Navigation"><a class="nom" href="/">Bader B.</a><a href="./" class=on aria-current=page>Présentation</a><a href="web/notebook.html">Notebook</a><a href="https://github.com/bader28-lab/wine-shop-stock-sales-analysis">GitHub</a><span class="avis">Version de soutenance, chiffres revus dans le notebook</span><button type="button">Plein écran</button></nav>
+<iframe class="cadre" src="web/slides.html" title="Présentation" allowfullscreen></iframe><script>
+const f=document.querySelector('.cadre'),b=document.querySelector('.nb-bar button');f.onload=()=>f.focus();b.hidden=!document.fullscreenEnabled;b.onclick=()=>{f.requestFullscreen();f.focus()};
+</script></body></html>
