@@ -2,9 +2,11 @@
 
 **Can an online wine shop trust its data, and where does its money sit?** Three exports that do not talk to each other (ERP, WordPress shop, mapping table) audited, joined without losing or duplicating a product, then analysed: price outliers, revenue concentration, stock value, margins and correlations. Reviewed after delivery, with four conclusions corrected.
 
+### Open online: [Interactive notebook](https://bader.page/wine-shop-stock-sales-analysis/web/notebook.html)
+
 [![Revenue and stock share by category](images/05_stock_vs_ca.png)](https://bader.page/wine-shop-stock-sales-analysis/)
 
-Project 6 of the OpenClassrooms Data Analyst program · Deliverables are in French · **[Read the notebook online](https://bader.page/wine-shop-stock-sales-analysis/)**
+Project 6 of the OpenClassrooms Data Analyst program · Deliverables are in French.
 
 ## Business context
 
